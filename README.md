@@ -14,7 +14,7 @@ The output table is partitioned by `days(rating_timestamp)` (leveraging [Iceberg
 - [Table internal maintenance](#table-internal-maintenance)
 
 ## Data Architecture
-<img width="1731" alt="image" src="https://github.com/user-attachments/assets/79551b02-e192-4203-9d6b-2ce07253056f" />
+<img width="1731" alt="image" src="docs/architecture.png" />
 
 ## Local setup
 We spin up a local Kafka cluster with Schema Registry based on the [Docker Compose file provided by Confluent](https://github.com/confluentinc/cp-all-in-one/blob/v8.3.2/cp-all-in-one-community/docker-compose.yml).
